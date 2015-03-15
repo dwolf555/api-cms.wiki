@@ -1,7 +1,8 @@
 # Welcome to the api-cms wiki!
 
-- [Project Plan](project-plan)
-- [The Why](the-why)
+- [Project Plan](notes/project-plan)
+- [The Why](notes/the-why)
+- [Routes](notes/routes)
 
 ## Documentation
 
